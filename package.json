@@ -1,0 +1,17 @@
+{
+  "name": "alpenglow-presentation",
+  "version": "1.0.0",
+  "description": "Alpenglow Consensus Formal Verification Presentation",
+  "main": "index.html",
+  "scripts": {
+    "dev": "serve .",
+    "build": "echo 'No build required for static site'"
+  },
+  "keywords": [
+    "presentation",
+    "alpenglow",
+    "consensus"
+  ],
+  "author": "",
+  "license": "Apache-2.0"
+}
